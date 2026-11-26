@@ -2,7 +2,7 @@
 
 ## About Me
 
-I started learning programming in 2025 and I am currently pursuing a degree in Computer Science. I have foundational knowledge in **C**, **Python**, **Java**, **GDScript**, and **RISC-V Assembly**, and I have already developed two small game projects.
+I started learning programming in 2025 and I am currently pursuing a degree in Computer Science. I have foundational knowledge in **C**, **Python**, **Java**, **GDScript**, and **C++**, and I have already developed three small game projects.
 
 I am a member of **QUASAR (Quantum Software Research League)** at my university, where I study the fundamentals of quantum physics and astrophysics. I've worked on quantum computing projects involving QAOA, VQE, and quantum neural networks.
 

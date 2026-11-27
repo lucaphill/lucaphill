@@ -4,7 +4,7 @@
 
 I started learning programming in 2025 and I am currently pursuing a degree in Computer Science. I have foundational knowledge in **C**, **Python**, **Java**, **GDScript**, and **C++**, and I have already developed three small game projects.
 
-## Skills
+### Skills
 
 ![Godot](https://img.shields.io/badge/Godot-478CBF.svg?style=for-the-badge&logo=godotengine&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C.svg?style=for-the-badge&logo=c&logoColor=white)
@@ -17,6 +17,7 @@ I started learning programming in 2025 and I am currently pursuing a degree in C
 ![Itch.io](https://img.shields.io/badge/Itch-%23FF0B34.svg?style=for-the-badge&logo=Itch.io&logoColor=white)
 ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) 
 
+---
 
 I am a member of **QUASAR (Quantum Software Research League)** at my university, where I study the fundamentals of quantum physics and astrophysics. I've worked on quantum computing projects involving QAOA, VQE, and quantum neural networks.
 
